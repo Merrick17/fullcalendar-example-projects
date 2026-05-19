@@ -14,6 +14,6 @@
     "@fullcalendar/interaction": "^5.4.0",
     "@fullcalendar/timegrid": "^5.4.0",
     "@fullcalendar/vue": "^5.4.0",
-    "nuxt": "^2.13.3"
+    "nuxt": "^4.4.6"
   }
 }
